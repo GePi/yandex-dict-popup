@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Yandex Dictionary Popup</h1>
+    <p class="description">Настройки расширения</p>
+
+    <label for="apiKey">API-ключ Yandex Dictionary</label>
+    <input type="text" id="apiKey" placeholder="dict.1.1.xxxxx..." spellcheck="false">
+
+    <button id="save">Сохранить</button>
+    <div id="status" class="status" hidden></div>
+
+    <p class="hint">
+      Получить ключ:
+      <a href="https://yandex.com/dev/dictionary/keys/get/?service=dict" target="_blank">
+        yandex.com/dev/dictionary
+      </a>
+    </p>
+  </div>
+  <script src="options.js"></script>
+</body>
+</html>
